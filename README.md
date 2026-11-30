@@ -1,2 +1,2 @@
 # bank-name
-bankCd &lt;-> bankName
+SouthKorea bankCd and bankName
